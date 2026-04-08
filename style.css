@@ -687,7 +687,7 @@ h1 span {
     gap: 80px;
 }
 .professional-journey{
-    padding-right: 20px;
+    padding-right: 16px;
 }
 .resume-header{
     margin-bottom: 16px;
@@ -715,15 +715,32 @@ h1 span {
 .resume-timeline{
     display: flex;
     flex-direction: column;
-    /* gap: 20px; */
 }
 .experience-card{
     position: relative;
     padding: 28.8px;
     border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
     border-radius: 12px;
-    padding-left: 10px;
     margin-bottom: 24px;
+    background-color: var(--surface-color);
+}
+.professional-journey .resume-timeline .experience-card{
+    overflow: hidden;
+}
+.professional-journey .resume-timeline .experience-card::before {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0;
+    height: 100%;
+    width: 4px;
+    background: linear-gradient(135deg, var(--accent-color), color-mix(in srgb, var(--accent-color), transparent 30%));
+    border-radius: 12px 0 0 12px; 
+}
+.professional-journey .resume-timeline .experience-card:hover {
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transform: translateY(-5px);
 }
 .resume-timeline .experience-card h3{
     color: var(--heading-color);
@@ -732,7 +749,9 @@ h1 span {
     font-weight: 600;
     margin-bottom: 4px;
     display: flex;
-    gap: 180px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
 }
 .resume-timeline .experience-card h4{
     color: var(--accent-color);
@@ -752,19 +771,23 @@ h1 span {
     padding-left: 10px;
     padding-right: 10px;
 }
+.academic-excellence .resume-timeline .experience-card h3 span{
+    background-color: var(--accent-color);
+    color: var(--white);
+
+}
 .experience-card .resume-description, 
 .experience-card ul {
     color: var(--text-muted);
     font-family: var(--default-font);
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.6;
     margin-top: 8px;
-    margin-bottom: 1rem;
+    margin-bottom: 16px;
 }
 .experience-card ul li{
     position: relative;
     padding-left: 24px;
-    margin-bottom: 12px;
     margin-bottom: 12px;
     list-style: none;
 }
@@ -777,9 +800,6 @@ h1 span {
   font-weight: 900;
   font-size: 18px;
 }
-.academic-excellence{
-    position: relative;
-}
 .academic-excellence .resume-timeline{
     margin-bottom: 16px;
     position: relative;
@@ -788,20 +808,21 @@ h1 span {
 .academic-excellence .resume-timeline::before {
     content: "";
     position: absolute;
-    top: 32px;
+    top: 34px;
     bottom: 32px;
     left: 0;
     width: 2px;
-    background-color: var(--accent-color);
+    background: linear-gradient(135deg, var(--accent-color), color-mix(in srgb, var(--accent-color), transparent 30%));
 }
 .timeline-marker {
     position: absolute;
-    left: -34px;
+    left: -35px;
     top: 32px;
-    width: 14px;
-    height: 14px;
+    width: 16px;
+    height: 16px;
     border-radius: 50%;
-    background-color: var(--white);
-    border: 2px solid var(--accent-color);
+    background-color: var(--accent-color);
+    border: 3px solid var(--white);
     z-index: 1;
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent-color), transparent 85%);
 }
