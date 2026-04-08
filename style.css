@@ -749,6 +749,8 @@ h1 span {
     font-weight: bold;
     border-radius: 20px;
     background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+    padding-left: 10px;
+    padding-right: 10px;
 }
 .experience-card .resume-description, 
 .experience-card ul {
