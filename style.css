@@ -750,7 +750,7 @@ h1 span {
     border-radius: 20px;
     background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
 }
-.experience-card .description, 
+.experience-card .resume-description, 
 .experience-card ul {
     color: var(--text-muted);
     font-family: var(--default-font);
